@@ -10,9 +10,9 @@ class Solution {
             int mid = left + (right - left) / 2;
 
             if (arr[mid] > arr[right]) {
-                left = mid + 1;
+                left = mid + 1; // minimum element in the right side
             } else {
-                right = mid;
+                right = mid; // minimum number in the left side
             }
         }
         return arr[left];
