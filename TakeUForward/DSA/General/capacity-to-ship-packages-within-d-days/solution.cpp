@@ -9,7 +9,7 @@ public:
 
         while(left <= right){
             int mid=left + (right-left)/2;
-            int daysRequired=1; // satrt with day 1.
+            int daysRequired=1; // satrt with day 1
             int sum=0;
 
             for(int i=0; i<n; i++){
