@@ -6,7 +6,7 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **188** | 0 | 188 | 0 | `2026-11-30` |
+| **189** | 0 | 189 | 0 | `2026-12-01` |
 
 ---
 
@@ -19,7 +19,7 @@
 | 0001 | [2050 COUNT GOOD NUMBERS](./LeetCode/2050-count-good-numbers) | [count-good-numbers](./LeetCode/2050-count-good-numbers/count-good-numbers.cpp) | 🟡 Medium | `General` | `2026-09-23` |
 | 0002 | [39 COMBINATION SUM](./LeetCode/39-combination-sum) | [combination-sum](./LeetCode/39-combination-sum/combination-sum.cpp) | 🟡 Medium | `Recursion` | `2026-09-24` |
 
-### TakeUForward (186)
+### TakeUForward (187)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
@@ -143,72 +143,73 @@
 | 0118 | [89. Non-overlapping Intervals](./TakeUForward/DSA/General/non-overlapping-intervals) | [Solution-2](./TakeUForward/DSA/General/non-overlapping-intervals/Solution-2.cpp) [CPP](./TakeUForward/DSA/General/non-overlapping-intervals/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-11-14` |
 | 0119 | [864. Number of Greater Elements to the Right](./TakeUForward/DSA/General/number-of-greater-elements-to-the-right) | [CPP](./TakeUForward/DSA/General/number-of-greater-elements-to-the-right/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-10-25` |
 | 0120 | [388. Number of Substrings Containing All Three Characters](./TakeUForward/DSA/Strings/number-of-substrings-containing-all-three-characters) | [CPP](./TakeUForward/DSA/Strings/number-of-substrings-containing-all-three-characters/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-10-14` |
-| 0121 | [895. Palindrome Check](./TakeUForward/DSA/Strings/palindrome-check) | [CPP](./TakeUForward/DSA/Strings/palindrome-check/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-11-26` |
-| 0122 | [136. Palindrome partitioning](./TakeUForward/DSA/Recursion/palindrome-partitioning) | [CPP](./TakeUForward/DSA/Recursion/palindrome-partitioning/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-09-26` |
-| 0123 | [987. Postfix to Infix Conversion](./TakeUForward/DSA/General/postfix-to-infix-conversion) | [CPP](./TakeUForward/DSA/General/postfix-to-infix-conversion/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-10-18` |
-| 0124 | [989. Postfix to Prefix Conversion](./TakeUForward/DSA/General/postfix-to-prefix-conversion) | [CPP](./TakeUForward/DSA/General/postfix-to-prefix-conversion/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-10-18` |
-| 0125 | [168. Postorder Traversal](./TakeUForward/DSA/Trees/postorder-traversal) | [CPP](./TakeUForward/DSA/Trees/postorder-traversal/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-10-26` |
-| 0126 | [266. Power Set Bit Manipulation](./TakeUForward/DSA/Bit-Manipulation/power-set-bit-manipulation) | [Solution-2](./TakeUForward/DSA/Bit-Manipulation/power-set-bit-manipulation/Solution-2.cpp) | ⚪ Unspecified | `DSA` | `2026-11-11` |
-| 0127 | [999. Prefix to Infix Conversion](./TakeUForward/DSA/General/prefix-to-infix-conversion) | [CPP](./TakeUForward/DSA/General/prefix-to-infix-conversion/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-10-18` |
-| 0128 | [1003. Prefix to Postfix Conversion](./TakeUForward/DSA/General/prefix-to-postfix-conversion) | [CPP](./TakeUForward/DSA/General/prefix-to-postfix-conversion/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-10-18` |
-| 0129 | [42. Preorder Traversal](./TakeUForward/DSA/Trees/preorder-traversal) | [CPP](./TakeUForward/DSA/Trees/preorder-traversal/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-10-26` |
-| 0130 | [288. Print all nodes at a distance of K in BT](./TakeUForward/DSA/General/print-all-nodes-at-a-distance-of-k-in-bt) | [CPP](./TakeUForward/DSA/General/print-all-nodes-at-a-distance-of-k-in-bt/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-11-01` |
-| 0131 | [836. Print all primes till N](./TakeUForward/DSA/General/print-all-primes-till-n) | [CPP](./TakeUForward/DSA/General/print-all-primes-till-n/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-11-08` |
-| 0132 | [195. Print root to leaf path in BT](./TakeUForward/DSA/General/print-root-to-leaf-path-in-bt) | [CPP](./TakeUForward/DSA/General/print-root-to-leaf-path-in-bt/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-10-31` |
-| 0133 | [107. Print the matrix in spiral manner](./TakeUForward/DSA/Arrays/print-the-matrix-in-spiral-manner) | [CPP](./TakeUForward/DSA/Arrays/print-the-matrix-in-spiral-manner/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-11-23` |
-| 0134 | [1024. Quick Sorting](./TakeUForward/DSA/Arrays/quick-sorting) | [Solution-1](./TakeUForward/DSA/Arrays/quick-sorting/Solution-1.cpp) [CPP](./TakeUForward/DSA/Arrays/quick-sorting/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-11-22` |
-| 0135 | [375. Rearrange array elements by sign](./TakeUForward/DSA/Arrays/rearrange-array-elements-by-sign) | [CPP](./TakeUForward/DSA/Arrays/rearrange-array-elements-by-sign/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-11-23` |
-| 0136 | [936. Recursive Bubble Sort](./TakeUForward/DSA/Recursion/recursive-bubble-sort) | [Solution-2](./TakeUForward/DSA/Recursion/recursive-bubble-sort/Solution-2.cpp) | ⚪ Unspecified | `DSA` | `2026-11-22` |
-| 0137 | [938. Remove duplicates from sorted DLL](./TakeUForward/DSA/Arrays/remove-duplicated-from-sorted-dll) | [CPP](./TakeUForward/DSA/Arrays/remove-duplicated-from-sorted-dll/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-10-09` |
-| 0138 | [196. Remove duplicates from sorted array](./TakeUForward/DSA/Arrays/remove-duplicates-from-sorted-array) | [CPP](./TakeUForward/DSA/Arrays/remove-duplicates-from-sorted-array/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-11-22` |
-| 0139 | [281. Remove K Digits](./TakeUForward/DSA/General/remove-k-digits) | [CPP](./TakeUForward/DSA/General/remove-k-digits/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-10-21` |
-| 0140 | [81. Remove Nth node from the back of the LL](./TakeUForward/DSA/Linked-List/remove-nth-node-from-the-back-of-the-ll) | [Solution-2](./TakeUForward/DSA/Linked-List/remove-nth-node-from-the-back-of-the-ll/Solution-2.cpp) [Solution-3](./TakeUForward/DSA/Linked-List/remove-nth-node-from-the-back-of-the-ll/Solution-3.cpp) [CPP](./TakeUForward/DSA/Linked-List/remove-nth-node-from-the-back-of-the-ll/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-10-03` |
-| 0141 | [820. Removing given node in Doubly Linked List](./TakeUForward/DSA/General/removing-given-node-in-dll) | [CPP](./TakeUForward/DSA/General/removing-given-node-in-dll/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-10-08` |
-| 0142 | [601. Reverse a Doubly Linked List](./TakeUForward/DSA/Linked-List/reverse-a-doubly-linked-list) | [Solution-3](./TakeUForward/DSA/Linked-List/reverse-a-doubly-linked-list/Solution-3.cpp) [CPP](./TakeUForward/DSA/Linked-List/reverse-a-doubly-linked-list/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-10-08` |
-| 0143 | [REVERSE A STACK](./TakeUForward/DSA/Stack-Queue/reverse-a-stack) | [CPP](./TakeUForward/DSA/Stack-Queue/reverse-a-stack/solution.cpp) | 🟡 Medium | `DSA` | `2026-09-23` |
-| 0144 | [294. Reverse a String I](./TakeUForward/DSA/Strings/reverse-a-string-i) | [CPP](./TakeUForward/DSA/Strings/reverse-a-string-i/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-11-27` |
-| 0145 | [357. Reverse a String II](./TakeUForward/DSA/Strings/reverse-a-string-ii) | [Solution-2](./TakeUForward/DSA/Strings/reverse-a-string-ii/Solution-2.cpp) [CPP](./TakeUForward/DSA/Strings/reverse-a-string-ii/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-11-26` |
-| 0146 | [741. Reverse an array](./TakeUForward/DSA/Arrays/reverse-an-array) | [CPP](./TakeUForward/DSA/Arrays/reverse-an-array/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-11-25` |
-| 0147 | [821. Reverse an array 2](./TakeUForward/DSA/Arrays/reverse-an-array-ii) | [CPP](./TakeUForward/DSA/Arrays/reverse-an-array-ii/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-11-27` |
-| 0148 | [189. Reverse every word in a string](./TakeUForward/DSA/Strings/reverse-every-word-in-a-string) | [CPP](./TakeUForward/DSA/Strings/reverse-every-word-in-a-string/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-11-11` |
-| 0149 | [56. Right/Left View of BT](./TakeUForward/DSA/General/right-left-view-of-bt) | [CPP](./TakeUForward/DSA/General/right-left-view-of-bt/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-10-29` |
-| 0150 | [149. Rotate a LL](./TakeUForward/DSA/Linked-List/rotate-a-ll) | [CPP](./TakeUForward/DSA/Linked-List/rotate-a-ll/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-10-07` |
-| 0151 | [70. Rotate matrix by 90 degrees](./TakeUForward/DSA/Arrays/rotate-matrix-by-90-degrees) | [CPP](./TakeUForward/DSA/Arrays/rotate-matrix-by-90-degrees/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-11-24` |
-| 0152 | [324. Rotate String](./TakeUForward/DSA/Strings/rotate-string) | [CPP](./TakeUForward/DSA/Strings/rotate-string/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-11-26` |
-| 0153 | [13. Search in BST](./TakeUForward/DSA/Trees/search-in-bst) | [CPP](./TakeUForward/DSA/Trees/search-in-bst/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-11-03` |
-| 0154 | [1039. Search in Linked List](./TakeUForward/DSA/Linked-List/search-in-linked-list) | [CPP](./TakeUForward/DSA/Linked-List/search-in-linked-list/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-10-03` |
-| 0155 | [112. Search in rotated sorted array-II](./TakeUForward/DSA/Arrays/search-in-rotated-sorted-array-2) | [CPP](./TakeUForward/DSA/Arrays/search-in-rotated-sorted-array-2/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-11-29` |
-| 0156 | [46. Search in rotated sorted array-I](./TakeUForward/DSA/Arrays/search-in-rotated-sorted-array-i) | [CPP](./TakeUForward/DSA/Arrays/search-in-rotated-sorted-array-i/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-11-29` |
-| 0157 | [255. Search insert position](./TakeUForward/DSA/Binary-Search/search-insert-position) | [CPP](./TakeUForward/DSA/Binary-Search/search-insert-position/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-11-28` |
-| 0158 | [2. Search X in sorted array](./TakeUForward/DSA/Arrays/search-x-in-sorted-array) | [CPP](./TakeUForward/DSA/Arrays/search-x-in-sorted-array/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-11-28` |
-| 0159 | [742. Second Highest Occurring Element](./TakeUForward/DSA/General/second-highest-occurring-element) | [CPP](./TakeUForward/DSA/General/second-highest-occurring-element/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-11-26` |
-| 0160 | [110. Segregate odd and even nodes in Linked List](./TakeUForward/DSA/Linked-List/segregate-odd-and-even-nodes-in-ll) | [CPP](./TakeUForward/DSA/Linked-List/segregate-odd-and-even-nodes-in-ll/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-10-05` |
-| 0161 | [1031. Selection Sort](./TakeUForward/DSA/Arrays/selection-sort) | [CPP](./TakeUForward/DSA/Arrays/selection-sort/solution.cpp) | 🟡 Medium | `DSA` | `2026-10-05` |
-| 0162 | [224. Single element in sorted array](./TakeUForward/DSA/Arrays/single-element-in-sorted-array) | [CPP](./TakeUForward/DSA/Arrays/single-element-in-sorted-array/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-11-29` |
-| 0163 | [63. Single Number - I](./TakeUForward/DSA/Bit-Manipulation/single-number---i) | [Solution-2](./TakeUForward/DSA/Bit-Manipulation/single-number---i/Solution-2.cpp) | ⚪ Unspecified | `DSA` | `2026-11-09` |
-| 0164 | [225. Single Number - II](./TakeUForward/DSA/Bit-Manipulation/single-number---ii) | [Solution-2](./TakeUForward/DSA/Bit-Manipulation/single-number---ii/Solution-2.cpp) | ⚪ Unspecified | `DSA` | `2026-11-09` |
-| 0165 | [346. Single Number - III](./TakeUForward/DSA/Bit-Manipulation/single-number---iii) | [Solution-2](./TakeUForward/DSA/Bit-Manipulation/single-number---iii/Solution-2.cpp) | ⚪ Unspecified | `DSA` | `2026-11-09` |
-| 0166 | [57. Sliding Window Maximum](./TakeUForward/DSA/Sliding-Window/sliding-window-maximum) | [Solution-1](./TakeUForward/DSA/Sliding-Window/sliding-window-maximum/Solution-1.cpp) | ⚪ Unspecified | `DSA` | `2026-10-21` |
-| 0167 | [778. Sort a Linked List of 0's 1's and 2's](./TakeUForward/DSA/Linked-List/sort-a-ll-of-0's-1's-and-2's) | [Solution-1](./TakeUForward/DSA/Linked-List/sort-a-ll-of-0's-1's-and-2's/Solution-1.cpp) [Solution-3](./TakeUForward/DSA/Linked-List/sort-a-ll-of-0's-1's-and-2's/Solution-3.cpp) [CPP](./TakeUForward/DSA/Linked-List/sort-a-ll-of-0's-1's-and-2's/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-10-08` |
-| 0168 | [36. Sort an array of 0's 1's and 2's](./TakeUForward/DSA/Arrays/sort-an-array-of-0's-1's-and-2's) | [Solution-2](./TakeUForward/DSA/Arrays/sort-an-array-of-0's-1's-and-2's/Solution-2.cpp) [CPP](./TakeUForward/DSA/Arrays/sort-an-array-of-0's-1's-and-2's/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-11-24` |
-| 0169 | [303. Sort Characters by Frequency](./TakeUForward/DSA/Arrays/sort-characters-by-frequency) | [Solution-1](./TakeUForward/DSA/Arrays/sort-characters-by-frequency/Solution-1.cpp) | ⚪ Unspecified | `DSA` | `2026-11-27` |
-| 0170 | [124. Sort LL](./TakeUForward/DSA/Linked-List/sort-ll) | [CPP](./TakeUForward/DSA/Linked-List/sort-ll/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-10-06` |
-| 0171 | [217. Stock span problem](./TakeUForward/DSA/General/stock-span-problem) | [CPP](./TakeUForward/DSA/General/stock-span-problem/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-10-24` |
-| 0172 | [965. Sum of Digits in a Given Number](./TakeUForward/DSA/General/sum-of-digits-in-a-given-number) | [CPP](./TakeUForward/DSA/General/sum-of-digits-in-a-given-number/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-11-27` |
-| 0173 | [932. Sum of First N Numbers](./TakeUForward/DSA/General/sum-of-first-n-numbers) | [CPP](./TakeUForward/DSA/General/sum-of-first-n-numbers/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-11-27` |
-| 0174 | [331. Sum of Subarray Minimums](./TakeUForward/DSA/Arrays/sum-of-subarray-minimums) | [Solution-2](./TakeUForward/DSA/Arrays/sum-of-subarray-minimums/Solution-2.cpp) | ⚪ Unspecified | `DSA` | `2026-10-19` |
-| 0175 | [359. Sum of Subarray Ranges](./TakeUForward/DSA/Arrays/sum-of-subarray-ranges) | [Solution-2](./TakeUForward/DSA/Arrays/sum-of-subarray-ranges/Solution-2.cpp) [CPP](./TakeUForward/DSA/Arrays/sum-of-subarray-ranges/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-10-20` |
-| 0176 | [805. Swap Two Numbers](./TakeUForward/DSA/General/swap-two-numbers) | [CPP](./TakeUForward/DSA/General/swap-two-numbers/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-11-09` |
-| 0177 | [180. Top View of BT](./TakeUForward/DSA/Trees/top-view-of-bt) | [CPP](./TakeUForward/DSA/Trees/top-view-of-bt/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-10-30` |
-| 0178 | [8. Trapping Rainwater](./TakeUForward/DSA/General/trapping-rainwater) | [Solution-2](./TakeUForward/DSA/General/trapping-rainwater/Solution-2.cpp) [Solution-3](./TakeUForward/DSA/General/trapping-rainwater/Solution-3.cpp) | ⚪ Unspecified | `DSA` | `2026-10-22` |
-| 0179 | [1014. Traversal in Linked List](./TakeUForward/DSA/Linked-List/traversal-in-linked-list) | [CPP](./TakeUForward/DSA/Linked-List/traversal-in-linked-list/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-10-03` |
-| 0180 | [1. Two Sum](./TakeUForward/DSA/Arrays/two-sum) | [CPP](./TakeUForward/DSA/Arrays/two-sum/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-11-24` |
-| 0181 | [122. Two sum in BST](./TakeUForward/DSA/Trees/two-sum-in-bst) | [Solution-2](./TakeUForward/DSA/Trees/two-sum-in-bst/Solution-2.cpp) | ⚪ Unspecified | `DSA` | `2026-11-07` |
-| 0182 | [750. Upper Bound](./TakeUForward/DSA/General/upper-bound) | [CPP](./TakeUForward/DSA/General/upper-bound/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-11-28` |
-| 0183 | [52. Valid Anagram](./TakeUForward/DSA/Strings/valid-anagram) | [CPP](./TakeUForward/DSA/Strings/valid-anagram/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-11-26` |
-| 0184 | [243. Valid Parenthesis Checker](./TakeUForward/DSA/Recursion/valid-paranthesis-checker) | [CPP](./TakeUForward/DSA/Recursion/valid-paranthesis-checker/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-11-18` |
-| 0185 | [193. Vertical Order Traversal](./TakeUForward/DSA/Trees/vertical-order-traversal) | [CPP](./TakeUForward/DSA/Trees/vertical-order-traversal/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-10-30` |
-| 0186 | [204. Zig Zag or Spiral Traversal](./TakeUForward/DSA/General/zig-zag-or-spiral-traversal) | [CPP](./TakeUForward/DSA/General/zig-zag-or-spiral-traversal/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-10-28` |
+| 0121 | [1049. Painter's Partition](./TakeUForward/DSA/General/painters-partition) | [CPP](./TakeUForward/DSA/General/painters-partition/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-12-01` |
+| 0122 | [895. Palindrome Check](./TakeUForward/DSA/Strings/palindrome-check) | [CPP](./TakeUForward/DSA/Strings/palindrome-check/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-11-26` |
+| 0123 | [136. Palindrome partitioning](./TakeUForward/DSA/Recursion/palindrome-partitioning) | [CPP](./TakeUForward/DSA/Recursion/palindrome-partitioning/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-09-26` |
+| 0124 | [987. Postfix to Infix Conversion](./TakeUForward/DSA/General/postfix-to-infix-conversion) | [CPP](./TakeUForward/DSA/General/postfix-to-infix-conversion/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-10-18` |
+| 0125 | [989. Postfix to Prefix Conversion](./TakeUForward/DSA/General/postfix-to-prefix-conversion) | [CPP](./TakeUForward/DSA/General/postfix-to-prefix-conversion/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-10-18` |
+| 0126 | [168. Postorder Traversal](./TakeUForward/DSA/Trees/postorder-traversal) | [CPP](./TakeUForward/DSA/Trees/postorder-traversal/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-10-26` |
+| 0127 | [266. Power Set Bit Manipulation](./TakeUForward/DSA/Bit-Manipulation/power-set-bit-manipulation) | [Solution-2](./TakeUForward/DSA/Bit-Manipulation/power-set-bit-manipulation/Solution-2.cpp) | ⚪ Unspecified | `DSA` | `2026-11-11` |
+| 0128 | [999. Prefix to Infix Conversion](./TakeUForward/DSA/General/prefix-to-infix-conversion) | [CPP](./TakeUForward/DSA/General/prefix-to-infix-conversion/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-10-18` |
+| 0129 | [1003. Prefix to Postfix Conversion](./TakeUForward/DSA/General/prefix-to-postfix-conversion) | [CPP](./TakeUForward/DSA/General/prefix-to-postfix-conversion/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-10-18` |
+| 0130 | [42. Preorder Traversal](./TakeUForward/DSA/Trees/preorder-traversal) | [CPP](./TakeUForward/DSA/Trees/preorder-traversal/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-10-26` |
+| 0131 | [288. Print all nodes at a distance of K in BT](./TakeUForward/DSA/General/print-all-nodes-at-a-distance-of-k-in-bt) | [CPP](./TakeUForward/DSA/General/print-all-nodes-at-a-distance-of-k-in-bt/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-11-01` |
+| 0132 | [836. Print all primes till N](./TakeUForward/DSA/General/print-all-primes-till-n) | [CPP](./TakeUForward/DSA/General/print-all-primes-till-n/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-11-08` |
+| 0133 | [195. Print root to leaf path in BT](./TakeUForward/DSA/General/print-root-to-leaf-path-in-bt) | [CPP](./TakeUForward/DSA/General/print-root-to-leaf-path-in-bt/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-10-31` |
+| 0134 | [107. Print the matrix in spiral manner](./TakeUForward/DSA/Arrays/print-the-matrix-in-spiral-manner) | [CPP](./TakeUForward/DSA/Arrays/print-the-matrix-in-spiral-manner/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-11-23` |
+| 0135 | [1024. Quick Sorting](./TakeUForward/DSA/Arrays/quick-sorting) | [Solution-1](./TakeUForward/DSA/Arrays/quick-sorting/Solution-1.cpp) [CPP](./TakeUForward/DSA/Arrays/quick-sorting/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-11-22` |
+| 0136 | [375. Rearrange array elements by sign](./TakeUForward/DSA/Arrays/rearrange-array-elements-by-sign) | [CPP](./TakeUForward/DSA/Arrays/rearrange-array-elements-by-sign/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-11-23` |
+| 0137 | [936. Recursive Bubble Sort](./TakeUForward/DSA/Recursion/recursive-bubble-sort) | [Solution-2](./TakeUForward/DSA/Recursion/recursive-bubble-sort/Solution-2.cpp) | ⚪ Unspecified | `DSA` | `2026-11-22` |
+| 0138 | [938. Remove duplicates from sorted DLL](./TakeUForward/DSA/Arrays/remove-duplicated-from-sorted-dll) | [CPP](./TakeUForward/DSA/Arrays/remove-duplicated-from-sorted-dll/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-10-09` |
+| 0139 | [196. Remove duplicates from sorted array](./TakeUForward/DSA/Arrays/remove-duplicates-from-sorted-array) | [CPP](./TakeUForward/DSA/Arrays/remove-duplicates-from-sorted-array/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-11-22` |
+| 0140 | [281. Remove K Digits](./TakeUForward/DSA/General/remove-k-digits) | [CPP](./TakeUForward/DSA/General/remove-k-digits/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-10-21` |
+| 0141 | [81. Remove Nth node from the back of the LL](./TakeUForward/DSA/Linked-List/remove-nth-node-from-the-back-of-the-ll) | [Solution-2](./TakeUForward/DSA/Linked-List/remove-nth-node-from-the-back-of-the-ll/Solution-2.cpp) [Solution-3](./TakeUForward/DSA/Linked-List/remove-nth-node-from-the-back-of-the-ll/Solution-3.cpp) [CPP](./TakeUForward/DSA/Linked-List/remove-nth-node-from-the-back-of-the-ll/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-10-03` |
+| 0142 | [820. Removing given node in Doubly Linked List](./TakeUForward/DSA/General/removing-given-node-in-dll) | [CPP](./TakeUForward/DSA/General/removing-given-node-in-dll/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-10-08` |
+| 0143 | [601. Reverse a Doubly Linked List](./TakeUForward/DSA/Linked-List/reverse-a-doubly-linked-list) | [Solution-3](./TakeUForward/DSA/Linked-List/reverse-a-doubly-linked-list/Solution-3.cpp) [CPP](./TakeUForward/DSA/Linked-List/reverse-a-doubly-linked-list/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-10-08` |
+| 0144 | [REVERSE A STACK](./TakeUForward/DSA/Stack-Queue/reverse-a-stack) | [CPP](./TakeUForward/DSA/Stack-Queue/reverse-a-stack/solution.cpp) | 🟡 Medium | `DSA` | `2026-09-23` |
+| 0145 | [294. Reverse a String I](./TakeUForward/DSA/Strings/reverse-a-string-i) | [CPP](./TakeUForward/DSA/Strings/reverse-a-string-i/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-11-27` |
+| 0146 | [357. Reverse a String II](./TakeUForward/DSA/Strings/reverse-a-string-ii) | [Solution-2](./TakeUForward/DSA/Strings/reverse-a-string-ii/Solution-2.cpp) [CPP](./TakeUForward/DSA/Strings/reverse-a-string-ii/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-11-26` |
+| 0147 | [741. Reverse an array](./TakeUForward/DSA/Arrays/reverse-an-array) | [CPP](./TakeUForward/DSA/Arrays/reverse-an-array/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-11-25` |
+| 0148 | [821. Reverse an array 2](./TakeUForward/DSA/Arrays/reverse-an-array-ii) | [CPP](./TakeUForward/DSA/Arrays/reverse-an-array-ii/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-11-27` |
+| 0149 | [189. Reverse every word in a string](./TakeUForward/DSA/Strings/reverse-every-word-in-a-string) | [CPP](./TakeUForward/DSA/Strings/reverse-every-word-in-a-string/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-11-11` |
+| 0150 | [56. Right/Left View of BT](./TakeUForward/DSA/General/right-left-view-of-bt) | [CPP](./TakeUForward/DSA/General/right-left-view-of-bt/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-10-29` |
+| 0151 | [149. Rotate a LL](./TakeUForward/DSA/Linked-List/rotate-a-ll) | [CPP](./TakeUForward/DSA/Linked-List/rotate-a-ll/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-10-07` |
+| 0152 | [70. Rotate matrix by 90 degrees](./TakeUForward/DSA/Arrays/rotate-matrix-by-90-degrees) | [CPP](./TakeUForward/DSA/Arrays/rotate-matrix-by-90-degrees/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-11-24` |
+| 0153 | [324. Rotate String](./TakeUForward/DSA/Strings/rotate-string) | [CPP](./TakeUForward/DSA/Strings/rotate-string/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-11-26` |
+| 0154 | [13. Search in BST](./TakeUForward/DSA/Trees/search-in-bst) | [CPP](./TakeUForward/DSA/Trees/search-in-bst/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-11-03` |
+| 0155 | [1039. Search in Linked List](./TakeUForward/DSA/Linked-List/search-in-linked-list) | [CPP](./TakeUForward/DSA/Linked-List/search-in-linked-list/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-10-03` |
+| 0156 | [112. Search in rotated sorted array-II](./TakeUForward/DSA/Arrays/search-in-rotated-sorted-array-2) | [CPP](./TakeUForward/DSA/Arrays/search-in-rotated-sorted-array-2/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-11-29` |
+| 0157 | [46. Search in rotated sorted array-I](./TakeUForward/DSA/Arrays/search-in-rotated-sorted-array-i) | [CPP](./TakeUForward/DSA/Arrays/search-in-rotated-sorted-array-i/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-11-29` |
+| 0158 | [255. Search insert position](./TakeUForward/DSA/Binary-Search/search-insert-position) | [CPP](./TakeUForward/DSA/Binary-Search/search-insert-position/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-11-28` |
+| 0159 | [2. Search X in sorted array](./TakeUForward/DSA/Arrays/search-x-in-sorted-array) | [CPP](./TakeUForward/DSA/Arrays/search-x-in-sorted-array/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-11-28` |
+| 0160 | [742. Second Highest Occurring Element](./TakeUForward/DSA/General/second-highest-occurring-element) | [CPP](./TakeUForward/DSA/General/second-highest-occurring-element/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-11-26` |
+| 0161 | [110. Segregate odd and even nodes in Linked List](./TakeUForward/DSA/Linked-List/segregate-odd-and-even-nodes-in-ll) | [CPP](./TakeUForward/DSA/Linked-List/segregate-odd-and-even-nodes-in-ll/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-10-05` |
+| 0162 | [1031. Selection Sort](./TakeUForward/DSA/Arrays/selection-sort) | [CPP](./TakeUForward/DSA/Arrays/selection-sort/solution.cpp) | 🟡 Medium | `DSA` | `2026-10-05` |
+| 0163 | [224. Single element in sorted array](./TakeUForward/DSA/Arrays/single-element-in-sorted-array) | [CPP](./TakeUForward/DSA/Arrays/single-element-in-sorted-array/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-11-29` |
+| 0164 | [63. Single Number - I](./TakeUForward/DSA/Bit-Manipulation/single-number---i) | [Solution-2](./TakeUForward/DSA/Bit-Manipulation/single-number---i/Solution-2.cpp) | ⚪ Unspecified | `DSA` | `2026-11-09` |
+| 0165 | [225. Single Number - II](./TakeUForward/DSA/Bit-Manipulation/single-number---ii) | [Solution-2](./TakeUForward/DSA/Bit-Manipulation/single-number---ii/Solution-2.cpp) | ⚪ Unspecified | `DSA` | `2026-11-09` |
+| 0166 | [346. Single Number - III](./TakeUForward/DSA/Bit-Manipulation/single-number---iii) | [Solution-2](./TakeUForward/DSA/Bit-Manipulation/single-number---iii/Solution-2.cpp) | ⚪ Unspecified | `DSA` | `2026-11-09` |
+| 0167 | [57. Sliding Window Maximum](./TakeUForward/DSA/Sliding-Window/sliding-window-maximum) | [Solution-1](./TakeUForward/DSA/Sliding-Window/sliding-window-maximum/Solution-1.cpp) | ⚪ Unspecified | `DSA` | `2026-10-21` |
+| 0168 | [778. Sort a Linked List of 0's 1's and 2's](./TakeUForward/DSA/Linked-List/sort-a-ll-of-0's-1's-and-2's) | [Solution-1](./TakeUForward/DSA/Linked-List/sort-a-ll-of-0's-1's-and-2's/Solution-1.cpp) [Solution-3](./TakeUForward/DSA/Linked-List/sort-a-ll-of-0's-1's-and-2's/Solution-3.cpp) [CPP](./TakeUForward/DSA/Linked-List/sort-a-ll-of-0's-1's-and-2's/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-10-08` |
+| 0169 | [36. Sort an array of 0's 1's and 2's](./TakeUForward/DSA/Arrays/sort-an-array-of-0's-1's-and-2's) | [Solution-2](./TakeUForward/DSA/Arrays/sort-an-array-of-0's-1's-and-2's/Solution-2.cpp) [CPP](./TakeUForward/DSA/Arrays/sort-an-array-of-0's-1's-and-2's/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-11-24` |
+| 0170 | [303. Sort Characters by Frequency](./TakeUForward/DSA/Arrays/sort-characters-by-frequency) | [Solution-1](./TakeUForward/DSA/Arrays/sort-characters-by-frequency/Solution-1.cpp) | ⚪ Unspecified | `DSA` | `2026-11-27` |
+| 0171 | [124. Sort LL](./TakeUForward/DSA/Linked-List/sort-ll) | [CPP](./TakeUForward/DSA/Linked-List/sort-ll/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-10-06` |
+| 0172 | [217. Stock span problem](./TakeUForward/DSA/General/stock-span-problem) | [CPP](./TakeUForward/DSA/General/stock-span-problem/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-10-24` |
+| 0173 | [965. Sum of Digits in a Given Number](./TakeUForward/DSA/General/sum-of-digits-in-a-given-number) | [CPP](./TakeUForward/DSA/General/sum-of-digits-in-a-given-number/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-11-27` |
+| 0174 | [932. Sum of First N Numbers](./TakeUForward/DSA/General/sum-of-first-n-numbers) | [CPP](./TakeUForward/DSA/General/sum-of-first-n-numbers/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-11-27` |
+| 0175 | [331. Sum of Subarray Minimums](./TakeUForward/DSA/Arrays/sum-of-subarray-minimums) | [Solution-2](./TakeUForward/DSA/Arrays/sum-of-subarray-minimums/Solution-2.cpp) | ⚪ Unspecified | `DSA` | `2026-10-19` |
+| 0176 | [359. Sum of Subarray Ranges](./TakeUForward/DSA/Arrays/sum-of-subarray-ranges) | [Solution-2](./TakeUForward/DSA/Arrays/sum-of-subarray-ranges/Solution-2.cpp) [CPP](./TakeUForward/DSA/Arrays/sum-of-subarray-ranges/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-10-20` |
+| 0177 | [805. Swap Two Numbers](./TakeUForward/DSA/General/swap-two-numbers) | [CPP](./TakeUForward/DSA/General/swap-two-numbers/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-11-09` |
+| 0178 | [180. Top View of BT](./TakeUForward/DSA/Trees/top-view-of-bt) | [CPP](./TakeUForward/DSA/Trees/top-view-of-bt/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-10-30` |
+| 0179 | [8. Trapping Rainwater](./TakeUForward/DSA/General/trapping-rainwater) | [Solution-2](./TakeUForward/DSA/General/trapping-rainwater/Solution-2.cpp) [Solution-3](./TakeUForward/DSA/General/trapping-rainwater/Solution-3.cpp) | ⚪ Unspecified | `DSA` | `2026-10-22` |
+| 0180 | [1014. Traversal in Linked List](./TakeUForward/DSA/Linked-List/traversal-in-linked-list) | [CPP](./TakeUForward/DSA/Linked-List/traversal-in-linked-list/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-10-03` |
+| 0181 | [1. Two Sum](./TakeUForward/DSA/Arrays/two-sum) | [CPP](./TakeUForward/DSA/Arrays/two-sum/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-11-24` |
+| 0182 | [122. Two sum in BST](./TakeUForward/DSA/Trees/two-sum-in-bst) | [Solution-2](./TakeUForward/DSA/Trees/two-sum-in-bst/Solution-2.cpp) | ⚪ Unspecified | `DSA` | `2026-11-07` |
+| 0183 | [750. Upper Bound](./TakeUForward/DSA/General/upper-bound) | [CPP](./TakeUForward/DSA/General/upper-bound/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-11-28` |
+| 0184 | [52. Valid Anagram](./TakeUForward/DSA/Strings/valid-anagram) | [CPP](./TakeUForward/DSA/Strings/valid-anagram/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-11-26` |
+| 0185 | [243. Valid Parenthesis Checker](./TakeUForward/DSA/Recursion/valid-paranthesis-checker) | [CPP](./TakeUForward/DSA/Recursion/valid-paranthesis-checker/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-11-18` |
+| 0186 | [193. Vertical Order Traversal](./TakeUForward/DSA/Trees/vertical-order-traversal) | [CPP](./TakeUForward/DSA/Trees/vertical-order-traversal/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-10-30` |
+| 0187 | [204. Zig Zag or Spiral Traversal](./TakeUForward/DSA/General/zig-zag-or-spiral-traversal) | [CPP](./TakeUForward/DSA/General/zig-zag-or-spiral-traversal/solution.cpp) | ⚪ Unspecified | `DSA` | `2026-10-28` |
 
 ---
 
